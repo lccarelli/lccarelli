@@ -51,9 +51,9 @@ Ese código es privado, así que lo cuento acá:
 - **Observable desde el día uno:** logs estructurados, métricas y alertas.
 - **Documentación que sobrevive al equipo:** ADRs, runbooks y lo que aprendo queda escrito.
 
-### Trayectoria
+### Experiencia
 
-Workia (Tech Lead) · Clip · Pomelo · redbee Studios · Cognitiva · Technisys. Antes de la tecnología trabajé en operaciones de seguros y RRHH, y recibí el premio **Inspirational Leadership** de Zurich. Estudio en la **UTN**.
+Workia (Tech Lead) · Clip · Pomelo · redbee Studios · Cognitiva · Technisys
 
 </details>
 
@@ -95,9 +95,9 @@ That code is private, so here's the short version:
 - **Observable from day one:** structured logs, metrics and alerts.
 - **Docs that outlive the team:** ADRs, runbooks, and what I learn gets written down.
 
-### Background
+### Experience
 
-Workia (Tech Lead) · Clip · Pomelo · redbee Studios · Cognitiva · Technisys. Before tech I worked in insurance and HR operations and received Zurich's **Inspirational Leadership** award. I study at **UTN**.
+Workia (Tech Lead) · Clip · Pomelo · redbee Studios · Cognitiva · Technisys
 
 </details>
 
