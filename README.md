@@ -30,7 +30,7 @@ Ese código es privado, así que lo cuento acá:
 
 ### En producción
 
-**[Ashvattha Yoga](https://apps.apple.com/ar/app/ashvattha-yoga/id6761851198)** ([Android](https://play.google.com/store/apps/details?id=io.snackfactory.ashvattha)): la primera app sobre **Turnify**, una plataforma de gestión para estudios que construimos con un socio. Incluye clases, tienda, cobros con Mercado Pago y lista de espera. Hice el backend reactivo en Kotlin y Spring Boot (WebFlux, R2DBC, PostgreSQL, Flyway), con JWT con roles, observabilidad con Micrometer y Loki, y tests de integración con Testcontainers. También hice la app en Flutter, con push, biometría y deep links.
+**Ashvattha Yoga** ([iOS](https://apps.apple.com/ar/app/ashvattha-yoga/id6761851198) · [Android](https://play.google.com/store/apps/details?id=io.snackfactory.ashvattha)): la primera app sobre **Turnify**, una plataforma de gestión para estudios que construimos con un socio. Incluye clases, tienda, cobros con Mercado Pago y lista de espera. Hice el backend reactivo en Kotlin y Spring Boot (WebFlux, R2DBC, PostgreSQL, Flyway), con JWT con roles, observabilidad con Micrometer y Loki, y tests de integración con Testcontainers. También hice la app en Flutter, con push, biometría y deep links.
 
 ### Proyectos
 
@@ -74,7 +74,7 @@ That code is private, so here's the short version:
 
 ### In production
 
-**[Ashvattha Yoga](https://apps.apple.com/ar/app/ashvattha-yoga/id6761851198)** ([Android](https://play.google.com/store/apps/details?id=io.snackfactory.ashvattha)): the first app on **Turnify**, a studio management platform I built with a partner. It covers classes, a store, Mercado Pago payments and a waitlist. I built the reactive backend in Kotlin and Spring Boot (WebFlux, R2DBC, PostgreSQL, Flyway), with role-based JWT, Micrometer and Loki observability, and Testcontainers integration tests. I also built the Flutter app, with push notifications, biometrics and deep links.
+**Ashvattha Yoga** ([iOS](https://apps.apple.com/ar/app/ashvattha-yoga/id6761851198) · [Android](https://play.google.com/store/apps/details?id=io.snackfactory.ashvattha)): the first app on **Turnify**, a studio management platform I built with a partner. It covers classes, a store, Mercado Pago payments and a waitlist. I built the reactive backend in Kotlin and Spring Boot (WebFlux, R2DBC, PostgreSQL, Flyway), with role-based JWT, Micrometer and Loki observability, and Testcontainers integration tests. I also built the Flutter app, with push notifications, biometrics and deep links.
 
 ### Projects
 
